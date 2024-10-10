@@ -1,0 +1,60 @@
+{
+	"name": "Event sheet 1",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 517508300343953
+				}
+			],
+			"actions": [],
+			"sid": 946809235304864
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 522563044975923
+				}
+			],
+			"actions": [
+				{
+					"id": "set-layer-scale",
+					"objectClass": "System",
+					"sid": 475294340331648,
+					"parameters": {
+						"layer": "1",
+						"scale": "sin(time*67)+2"
+					}
+				},
+				{
+					"id": "set-layer-angle",
+					"objectClass": "System",
+					"sid": 740719708410513,
+					"disabled": true,
+					"parameters": {
+						"layer": "1",
+						"angle": "time*37"
+					}
+				},
+				{
+					"id": "set-layer-angle",
+					"objectClass": "System",
+					"sid": 232495650014349,
+					"disabled": true,
+					"parameters": {
+						"layer": "1",
+						"angle": "180"
+					}
+				}
+			],
+			"sid": 301894102191571
+		}
+	],
+	"sid": 498638073314272
+}

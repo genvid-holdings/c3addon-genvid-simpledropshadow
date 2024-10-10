@@ -1,0 +1,65 @@
+{
+    "$schema": "../SDK/effect-sdk/effect.addon.schema.json",
+    "is-c3-addon": true,
+    "type": "effect",
+    "name": "SimpleDropShadow",
+    "id": "simpledropshadow",
+    "version": "1.0.0.0",
+    "author": "Genvid Technologies, LLC",
+    "website": "https://www.genvid.com",
+    "documentation": "https://bitbucket.org/genvidtech/c3addon-genvid-simpledropshadow",
+    "description": "A simple but fast drop shadow effect",
+    "supported-renderers": [
+        "webgl",
+        "webgl2",
+        "webgpu"
+    ],
+    "file-list": [
+        "lang/en-US.json",
+        "addon.json",
+        "effect.fx",
+        "effect.webgl2.fx",
+        "effect.wgsl"
+    ],
+    "category": "other",
+    "blends-background": true,
+    "cross-sampling": true,
+    "preserves-opaqueness": false,
+    "animated": false,
+    "must-predraw": false,
+    "extend-box": {
+        "horizontal": 10,
+        "vertical": 10
+    },
+    "is-deprecated": false,
+    "parameters": [
+        {
+            "id": "offsetX",
+            "type": "float",
+            "initial-value": 1,
+            "uniform": "uOffsetX"
+        },
+        {
+            "id": "offsetY",
+            "type": "float",
+            "initial-value": 1,
+            "uniform": "uOffsetY"
+        },
+        {
+            "id": "opacity",
+            "type": "percent",
+            "initial-value": 1.0,
+            "uniform": "uOpacity"
+        },
+        {
+            "id": "color",
+            "type": "color",
+            "initial-value": [
+                0,
+                0,
+                0
+            ],
+            "uniform": "uColor"
+        }
+    ]
+}

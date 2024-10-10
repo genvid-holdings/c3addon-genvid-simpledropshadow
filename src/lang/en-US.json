@@ -1,0 +1,31 @@
+{
+    "$schema": "../../SDK/effect-sdk/effect.lang.schema.json",
+    "languageTag": "en-US",
+    "fileDescription": "Strings for the 'Simple Drop Shadow' effect.",
+    "text": {
+        "effects": {
+            "simpledropshadow": {
+                "name": "SimpleDropShadow",
+                "description": "A simple but fast drop shadow effect for objects. No blur effects, single color, distance limited to 10 pixels",
+                "parameters": {
+                    "offsetX": {
+                        "name": "Offset X",
+                        "desc": "Horizontal distance of the shadow from the object (positive is right)."
+                    },
+                    "offsetY": {
+                        "name": "Offset Y",
+                        "desc": "Vertical distance of the shadow from the object (positive is down)."
+                    },
+                    "opacity": {
+                        "name": "Opacity",
+                        "desc": "Opacity of the shadow."
+                    },
+                    "color": {
+                        "name": "Color",
+                        "desc": "Color of the shadow."
+                    }
+                }
+            }
+        }
+    }
+}
